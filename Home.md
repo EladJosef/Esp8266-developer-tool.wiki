@@ -46,8 +46,9 @@ npm run dev
 You can start from connect your esp8266 with the skeleton_code that in the `/skeleton_code/` but   
 if you just want to start using the app, just prees skip connect   
 
-if you want to use the skeleton_code soo compile the code from `/skeleton_code/` dir and upload it   
+If you want to use the skeleton_code soo compile the code from `/skeleton_code/` dir and upload it   
 to your Esp8266, I recommend using the `Arduino IDE` to compile and upload.
+After you can use the keyboard Numpad and arrows to input the address.
 
 ### Opening Page and menu
 After skip connecting or connecting, menu opend and you have the following options : 
